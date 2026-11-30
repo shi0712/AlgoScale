@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "status": "Preliminary",
   "problem": {
     "problemId": 102,
@@ -96,7 +96,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 51.641715,
+      "score": 51.563013,
       "sourceCodeUrl": "./generated/interactive/submissions/2351.cpp",
       "outputTokens": 25929
     },
@@ -124,7 +124,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 28.254775,
+      "score": 28.241543,
       "sourceCodeUrl": "./generated/interactive/submissions/1825.cpp",
       "outputTokens": 60276
     },
@@ -138,7 +138,7 @@
       "validScoringPoints": 18,
       "pointCount": 20,
       "allPointsSuccessful": false,
-      "score": 66.566857,
+      "score": 66.332262,
       "sourceCodeUrl": "./generated/interactive/submissions/2566.cpp",
       "outputTokens": 33589
     },
@@ -152,7 +152,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 62.754412,
+      "score": 62.660361,
       "sourceCodeUrl": "./generated/interactive/submissions/1917.cpp",
       "outputTokens": 4540
     },
@@ -166,7 +166,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 58.774777,
+      "score": 58.680726,
       "sourceCodeUrl": "./generated/interactive/submissions/1872.cpp",
       "outputTokens": 15966
     },
@@ -180,7 +180,7 @@
       "validScoringPoints": 7,
       "pointCount": 20,
       "allPointsSuccessful": false,
-      "score": 32.596511,
+      "score": 32.234824,
       "sourceCodeUrl": "./generated/interactive/submissions/2132.cpp",
       "outputTokens": 61848
     },
@@ -194,9 +194,23 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 51.593536,
+      "score": 51.514834,
       "sourceCodeUrl": "./generated/interactive/submissions/2808.cpp",
       "outputTokens": 62519
+    },
+    {
+      "submissionId": "2844",
+      "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+      "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+      "mode": "direct",
+      "harness": null,
+      "successfulPoints": 8,
+      "validScoringPoints": 8,
+      "pointCount": 20,
+      "allPointsSuccessful": false,
+      "score": 36.634175,
+      "sourceCodeUrl": "./generated/interactive/submissions/2844.cpp",
+      "outputTokens": 68862
     },
     {
       "submissionId": "2190",
@@ -208,7 +222,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 77.538205,
+      "score": 77.435142,
       "sourceCodeUrl": "./generated/interactive/submissions/2190.cpp",
       "outputTokens": 82899
     },
@@ -229,28 +243,28 @@
   ],
   "scopes": {
     "direct": {
-      "competitorCount": 11,
+      "competitorCount": 12,
       "competitors": [
         {
           "model": "GPT-6.2 Sol",
           "modelKey": "gpt-6.2-sol",
           "mode": "direct",
           "harness": null,
-          "problemScore": 58.774777
+          "problemScore": 58.680726
         },
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "direct",
           "harness": null,
-          "problemScore": 62.754412
+          "problemScore": 62.660361
         },
         {
           "model": "Claude Opus 5.5",
           "modelKey": "claude-opus-5-5",
           "mode": "direct",
           "harness": null,
-          "problemScore": 51.641715
+          "problemScore": 51.563013
         },
         {
           "model": "Qwen4 Max",
@@ -271,7 +285,7 @@
           "modelKey": "deepseek-v4.1-flash-1017",
           "mode": "direct",
           "harness": null,
-          "problemScore": 28.254775
+          "problemScore": 28.241543
         },
         {
           "model": "Claude Sonnet 5.5",
@@ -285,28 +299,35 @@
           "modelKey": "minimax-m3.1-flash",
           "mode": "direct",
           "harness": null,
-          "problemScore": 51.593536
+          "problemScore": 51.514834
         },
         {
           "model": "Qwen3.8-27B",
           "modelKey": "qwen3.8-27b",
           "mode": "direct",
           "harness": null,
-          "problemScore": 77.538205
+          "problemScore": 77.435142
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
           "modelKey": "ernie-5.5-flash-preview",
           "mode": "direct",
           "harness": null,
-          "problemScore": 66.566857
+          "problemScore": 66.332262
+        },
+        {
+          "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+          "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+          "mode": "direct",
+          "harness": null,
+          "problemScore": 36.634175
         },
         {
           "model": "GPT-OSS-120B",
           "modelKey": "gpt-oss-120b",
           "mode": "direct",
           "harness": null,
-          "problemScore": 32.596511
+          "problemScore": 32.234824
         }
       ],
       "points": [
@@ -362,6 +383,12 @@
             {
               "model": "MiniMax-M3.1-Flash",
               "modelKey": "minimax-m3.1-flash",
+              "mode": "direct",
+              "harness": null
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null
             },
@@ -466,6 +493,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2808"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 1.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "Qwen3.8-27B",
@@ -604,6 +642,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2132"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 16.0,
+              "score": 98.882244,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -766,6 +815,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -904,6 +964,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -928,6 +999,12 @@
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -941,6 +1018,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2132"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 55.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -1180,6 +1268,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -1261,6 +1360,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2132"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 757.0,
+              "score": 50.243249,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "Claude Opus 5.5",
@@ -1456,6 +1566,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -1594,6 +1715,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -1610,26 +1742,37 @@
           "testId": 10,
           "scale": "n10",
           "threshold": 2500.0,
-          "record": 214.0,
+          "record": 182.0,
           "metric": "flips",
           "recordHolders": [
             {
-              "model": "GPT-OSS-120B",
-              "modelKey": "gpt-oss-120b",
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 182.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2844"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
               "harness": null,
               "interactionCount": 214.0,
-              "score": 100.0,
+              "score": 97.258057,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2132"
             },
             {
@@ -1638,7 +1781,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 874.0,
-              "score": 50.59279,
+              "score": 49.205565,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2566"
@@ -1649,7 +1792,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1338.0,
-              "score": 25.838054,
+              "score": 25.129589,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1917"
@@ -1660,7 +1803,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1338.0,
-              "score": 25.838054,
+              "score": 25.129589,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1872"
@@ -1671,7 +1814,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1370.0,
-              "score": 24.434555,
+              "score": 23.764573,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2351"
@@ -1682,7 +1825,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1370.0,
-              "score": 24.434555,
+              "score": 23.764573,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2808"
@@ -1693,7 +1836,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1410.0,
-              "score": 22.735292,
+              "score": 22.111904,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2190"
@@ -1704,7 +1847,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 2080.0,
-              "score": 3.375562,
+              "score": 3.283006,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1825"
@@ -1870,6 +2013,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -1999,6 +2153,17 @@
             {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null,
               "interactionCount": null,
@@ -2146,6 +2311,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -2284,6 +2460,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -2300,26 +2487,37 @@
           "testId": 15,
           "scale": "n10",
           "threshold": 2500.0,
-          "record": 349.0,
+          "record": 299.0,
           "metric": "flips",
           "recordHolders": [
             {
-              "model": "GPT-OSS-120B",
-              "modelKey": "gpt-oss-120b",
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 299.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2844"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
               "harness": null,
               "interactionCount": 349.0,
-              "score": 100.0,
+              "score": 95.508217,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2132"
             },
             {
@@ -2328,7 +2526,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 655.0,
-              "score": 73.571891,
+              "score": 70.267201,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2566"
@@ -2339,7 +2537,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1283.0,
-              "score": 32.011081,
+              "score": 30.573212,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2190"
@@ -2350,7 +2548,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1401.0,
-              "score": 26.104451,
+              "score": 24.931896,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1917"
@@ -2361,7 +2559,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1401.0,
-              "score": 26.104451,
+              "score": 24.931896,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1872"
@@ -2372,7 +2570,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1535.0,
-              "score": 20.126757,
+              "score": 19.222707,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2351"
@@ -2383,7 +2581,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 1535.0,
-              "score": 20.126757,
+              "score": 19.222707,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2808"
@@ -2394,7 +2592,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 2079.0,
-              "score": 3.830746,
+              "score": 3.658677,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1825"
@@ -2566,6 +2764,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -2695,6 +2904,17 @@
             {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null,
               "interactionCount": null,
@@ -2842,6 +3062,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -2901,6 +3132,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2190"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 129.0,
+              "score": 90.889044,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "Claude Opus 5.5",
@@ -3028,6 +3270,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2566"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 129.0,
+              "score": 92.668959,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "GPT-OSS-120B",
@@ -4657,7 +4910,7 @@
       ]
     },
     "combined": {
-      "competitorCount": 16,
+      "competitorCount": 17,
       "competitors": [
         {
           "model": "GPT-6.2 Astra",
@@ -4765,6 +5018,13 @@
           "problemScore": 62.433179
         },
         {
+          "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+          "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+          "mode": "direct",
+          "harness": null,
+          "problemScore": 35.05282
+        },
+        {
           "model": "GPT-OSS-120B",
           "modelKey": "gpt-oss-120b",
           "mode": "direct",
@@ -4855,6 +5115,12 @@
             {
               "model": "MiniMax-M3.1-Flash",
               "modelKey": "minimax-m3.1-flash",
+              "mode": "direct",
+              "harness": null
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null
             },
@@ -5014,6 +5280,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2808"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 1.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "Qwen3.8-27B",
@@ -5207,6 +5484,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2132"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 16.0,
+              "score": 98.882244,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -5424,6 +5712,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -5617,6 +5916,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -5647,6 +5957,12 @@
               "modelKey": "kimi-k3.1-pro",
               "mode": "agent",
               "harness": "Kimi Code"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -5671,6 +5987,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2501"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 55.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -6009,6 +6336,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -6145,6 +6483,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2132"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 757.0,
+              "score": 49.118286,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "Claude Opus 5.5",
@@ -6395,6 +6744,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -6588,6 +6948,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -6658,6 +7029,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1974"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 182.0,
+              "score": 90.25,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "GPT-OSS-120B",
@@ -6974,6 +7356,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -7158,6 +7551,17 @@
             {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null,
               "interactionCount": null,
@@ -7360,6 +7764,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -7553,6 +7968,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -7623,6 +8049,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1974"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 299.0,
+              "score": 81.169552,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "GPT-OSS-120B",
@@ -7939,6 +8376,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -8129,6 +8577,17 @@
             {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
               "harness": null,
               "interactionCount": null,
@@ -8331,6 +8790,17 @@
               "sourceSubmissionId": null
             },
             {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": null,
+              "score": 0.0,
+              "valid": false,
+              "isRecord": false,
+              "sourceSubmissionId": null
+            },
+            {
               "model": "Qwen4 Max",
               "modelKey": "qwen4-max",
               "mode": "direct",
@@ -8445,6 +8915,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2501"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 129.0,
+              "score": 90.307123,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "Claude Opus 5.5",
@@ -8594,6 +9075,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2566"
+            },
+            {
+              "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
+              "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 129.0,
+              "score": 91.329184,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2844"
             },
             {
               "model": "GPT-OSS-120B",
