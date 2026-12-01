@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "status": "Preliminary",
   "problem": {
     "problemId": 82,
@@ -152,7 +152,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 77.501192,
+      "score": 68.164852,
       "sourceCodeUrl": "./generated/interactive/submissions/1941.cpp",
       "outputTokens": 8317
     },
@@ -166,7 +166,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 99.988893,
+      "score": 90.653182,
       "sourceCodeUrl": "./generated/interactive/submissions/1846.cpp",
       "outputTokens": 18608
     },
@@ -225,25 +225,46 @@
       "score": 5.000001,
       "sourceCodeUrl": "./generated/interactive/submissions/2152.cpp",
       "outputTokens": 121247
+    },
+    {
+      "submissionId": "2929",
+      "model": "Sakana Fugu Ultra v2",
+      "modelKey": "sakana-fugu-ultra-v2",
+      "mode": "direct",
+      "harness": null,
+      "successfulPoints": 20,
+      "validScoringPoints": 20,
+      "pointCount": 20,
+      "allPointsSuccessful": true,
+      "score": 90.753893,
+      "sourceCodeUrl": "./generated/interactive/submissions/2929.cpp",
+      "outputTokens": 194787
     }
   ],
   "scopes": {
     "direct": {
-      "competitorCount": 12,
+      "competitorCount": 13,
       "competitors": [
         {
           "model": "GPT-6.2 Sol",
           "modelKey": "gpt-6.2-sol",
           "mode": "direct",
           "harness": null,
-          "problemScore": 99.988893
+          "problemScore": 90.653182
         },
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "direct",
           "harness": null,
-          "problemScore": 77.501192
+          "problemScore": 68.164852
+        },
+        {
+          "model": "Sakana Fugu Ultra v2",
+          "modelKey": "sakana-fugu-ultra-v2",
+          "mode": "direct",
+          "harness": null,
+          "problemScore": 90.753893
         },
         {
           "model": "Claude Opus 5.5",
@@ -377,6 +398,12 @@
               "modelKey": "qwen3.8-27b",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -480,6 +507,17 @@
               "sourceSubmissionId": "2152"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 0.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "direct",
@@ -550,6 +588,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 3481.0,
+              "score": 86.289808,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "Claude Opus 5.5",
@@ -667,26 +716,37 @@
           "testId": 3,
           "scale": "n23000",
           "threshold": 23000.0,
-          "record": 11500.0,
+          "record": 7671.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 7671.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 11500.0,
-              "score": 100.0,
+              "score": 56.281807,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -695,7 +755,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 11501.0,
-              "score": 99.982609,
+              "score": 56.272019,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -706,7 +766,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22998.0,
-              "score": 3e-06,
+              "score": 2e-06,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2316"
@@ -717,7 +777,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22998.0,
-              "score": 3e-06,
+              "score": 2e-06,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2394"
@@ -728,7 +788,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22999.0,
-              "score": 1e-06,
+              "score": 0.0,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1834"
@@ -739,7 +799,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22999.0,
-              "score": 1e-06,
+              "score": 0.0,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2564"
@@ -750,7 +810,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22999.0,
-              "score": 1e-06,
+              "score": 0.0,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2152"
@@ -824,6 +884,12 @@
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -837,6 +903,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -1005,6 +1082,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42159.0,
+              "score": 81.895448,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5",
               "mode": "direct",
@@ -1120,26 +1208,37 @@
           "testId": 6,
           "scale": "n96000",
           "threshold": 96000.0,
-          "record": 48000.0,
+          "record": 46893.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 46893.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 48000.0,
-              "score": 100.0,
+              "score": 95.542295,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -1148,7 +1247,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 48001.0,
-              "score": 99.995833,
+              "score": 95.538314,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -1309,6 +1408,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 66668.0,
+              "score": 44.440889,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5",
               "mode": "direct",
@@ -1432,6 +1542,12 @@
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -1445,6 +1561,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -1613,6 +1740,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 49541.0,
+              "score": 76.399519,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5",
               "mode": "direct",
@@ -1728,26 +1866,37 @@
           "testId": 10,
           "scale": "n99000",
           "threshold": 99000.0,
-          "record": 49500.0,
+          "record": 33811.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 33811.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 49500.0,
-              "score": 100.0,
+              "score": 57.65829,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -1756,7 +1905,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49501.0,
-              "score": 99.99596,
+              "score": 57.655961,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -1877,26 +2026,37 @@
           "testId": 11,
           "scale": "n100000",
           "threshold": 100000.0,
-          "record": 50000.0,
+          "record": 41977.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 41977.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 74.257385,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -1905,7 +2065,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50001.0,
-              "score": 99.996,
+              "score": 74.254414,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -2034,6 +2194,12 @@
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -2047,6 +2213,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -2175,32 +2352,37 @@
           "testId": 13,
           "scale": "n91000",
           "threshold": 91000.0,
-          "record": 45500.0,
+          "record": 45231.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 45231.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 100.0,
+              "score": 98.827986,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -2209,9 +2391,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 100.0,
+              "score": 98.827986,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -2370,6 +2552,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 66334.0,
+              "score": 44.442658,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5",
               "mode": "direct",
@@ -2493,6 +2686,12 @@
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -2506,6 +2705,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -2642,6 +2852,12 @@
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -2655,6 +2871,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -2783,32 +3010,37 @@
           "testId": 17,
           "scale": "n93700",
           "threshold": 93700.0,
-          "record": 46850.0,
+          "record": 31235.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 31235.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 46850.0,
-              "score": 100.0,
+              "score": 56.253002,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -2817,9 +3049,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 46850.0,
-              "score": 100.0,
+              "score": 56.253002,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -2938,26 +3170,37 @@
           "testId": 18,
           "scale": "n99900",
           "threshold": 99900.0,
-          "record": 49950.0,
+          "record": 42011.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42011.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 49950.0,
-              "score": 100.0,
+              "score": 74.452432,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -2966,7 +3209,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49952.0,
-              "score": 99.991992,
+              "score": 74.44647,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -3127,6 +3370,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 54831.0,
+              "score": 81.609542,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5",
               "mode": "direct",
@@ -3250,6 +3504,12 @@
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -3263,6 +3523,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -5022,28 +5293,21 @@
       ]
     },
     "combined": {
-      "competitorCount": 17,
+      "competitorCount": 18,
       "competitors": [
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 97.601204
+          "problemScore": 88.265525
         },
         {
           "model": "GPT-6.2 Sol",
           "modelKey": "gpt-6.2-sol",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 99.971355
-        },
-        {
-          "model": "GPT-6.2 Sol",
-          "modelKey": "gpt-6.2-sol",
-          "mode": "direct",
-          "harness": null,
-          "problemScore": 99.98794
+          "problemScore": 90.640898
         },
         {
           "model": "Claude Opus 5.5",
@@ -5053,18 +5317,32 @@
           "problemScore": 5.000002
         },
         {
+          "model": "GPT-6.2 Sol",
+          "modelKey": "gpt-6.2-sol",
+          "mode": "direct",
+          "harness": null,
+          "problemScore": 90.652229
+        },
+        {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "direct",
           "harness": null,
-          "problemScore": 77.500953
+          "problemScore": 68.164613
+        },
+        {
+          "model": "Sakana Fugu Ultra v2",
+          "modelKey": "sakana-fugu-ultra-v2",
+          "mode": "direct",
+          "harness": null,
+          "problemScore": 90.75294
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "modelKey": "deepseek-v4.1-flash-1017",
           "mode": "agent",
           "harness": "DeepSeek Harness",
-          "problemScore": 64.993722
+          "problemScore": 55.658056
         },
         {
           "model": "Claude Opus 5.5",
@@ -5229,6 +5507,12 @@
               "modelKey": "qwen3.8-27b",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null
             }
           ],
           "results": [
@@ -5376,6 +5660,17 @@
               "sourceSubmissionId": "2152"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 0.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "direct",
@@ -5479,6 +5774,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 3481.0,
+              "score": 86.289808,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -5629,26 +5935,37 @@
           "testId": 3,
           "scale": "n23000",
           "threshold": 23000.0,
-          "record": 11500.0,
+          "record": 7671.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 7671.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 11500.0,
-              "score": 100.0,
+              "score": 56.281807,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -5657,7 +5974,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 11501.0,
-              "score": 99.982609,
+              "score": 56.272019,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -5668,7 +5985,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 11501.0,
-              "score": 99.982609,
+              "score": 56.272019,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -5679,7 +5996,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 11501.0,
-              "score": 99.982609,
+              "score": 56.272019,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -5690,7 +6007,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 11501.0,
-              "score": 99.982609,
+              "score": 56.272019,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -5701,7 +6018,7 @@
               "mode": "agent",
               "harness": "Claude Code",
               "interactionCount": 22998.0,
-              "score": 3e-06,
+              "score": 2e-06,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2442"
@@ -5712,7 +6029,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22998.0,
-              "score": 3e-06,
+              "score": 2e-06,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2316"
@@ -5723,7 +6040,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22998.0,
-              "score": 3e-06,
+              "score": 2e-06,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2394"
@@ -5734,7 +6051,7 @@
               "mode": "agent",
               "harness": "Kimi Code",
               "interactionCount": 22998.0,
-              "score": 3e-06,
+              "score": 2e-06,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2502"
@@ -5745,7 +6062,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22999.0,
-              "score": 1e-06,
+              "score": 0.0,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1834"
@@ -5756,7 +6073,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22999.0,
-              "score": 1e-06,
+              "score": 0.0,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2564"
@@ -5767,7 +6084,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 22999.0,
-              "score": 1e-06,
+              "score": 0.0,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2152"
@@ -5882,6 +6199,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.996,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -6128,6 +6456,17 @@
               "sourceSubmissionId": "1975"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42159.0,
+              "score": 81.895448,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5-cc",
               "mode": "agent",
@@ -6265,32 +6604,37 @@
           "testId": 6,
           "scale": "n96000",
           "threshold": 96000.0,
-          "record": 48000.0,
+          "record": 46893.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 46893.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 48000.0,
-              "score": 100.0,
+              "score": 95.542295,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2081"
             },
             {
@@ -6299,9 +6643,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 48000.0,
-              "score": 100.0,
+              "score": 95.542295,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -6310,7 +6654,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 48001.0,
-              "score": 99.995833,
+              "score": 95.538314,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -6321,7 +6665,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 48001.0,
-              "score": 99.995833,
+              "score": 95.538314,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -6332,7 +6676,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 48001.0,
-              "score": 99.995833,
+              "score": 95.538314,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -6548,6 +6892,17 @@
               "sourceSubmissionId": "2032"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 66668.0,
+              "score": 44.440889,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5-cc",
               "mode": "agent",
@@ -6734,6 +7089,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.996923,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -6980,6 +7346,17 @@
               "sourceSubmissionId": "1975"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 49541.0,
+              "score": 76.399519,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5-cc",
               "mode": "agent",
@@ -7117,26 +7494,37 @@
           "testId": 10,
           "scale": "n99000",
           "threshold": 99000.0,
-          "record": 49500.0,
+          "record": 33811.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 33811.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 49500.0,
-              "score": 100.0,
+              "score": 57.65829,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -7145,7 +7533,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 49501.0,
-              "score": 99.99596,
+              "score": 57.655961,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -7156,7 +7544,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 49501.0,
-              "score": 99.99596,
+              "score": 57.655961,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -7167,7 +7555,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 49501.0,
-              "score": 99.99596,
+              "score": 57.655961,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -7178,7 +7566,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49501.0,
-              "score": 99.99596,
+              "score": 57.655961,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -7321,26 +7709,37 @@
           "testId": 11,
           "scale": "n100000",
           "threshold": 100000.0,
-          "record": 50000.0,
+          "record": 41977.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 41977.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 74.257385,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -7349,7 +7748,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 50001.0,
-              "score": 99.996,
+              "score": 74.254414,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -7360,7 +7759,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50001.0,
-              "score": 99.996,
+              "score": 74.254414,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -7371,7 +7770,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50001.0,
-              "score": 99.996,
+              "score": 74.254414,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -7382,7 +7781,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50001.0,
-              "score": 99.996,
+              "score": 74.254414,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -7576,6 +7975,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.995238,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
@@ -7735,44 +8145,37 @@
           "testId": 13,
           "scale": "n91000",
           "threshold": 91000.0,
-          "record": 45500.0,
+          "record": 45231.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 45231.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 45500.0,
-              "score": 100.0,
+              "score": 98.827986,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2081"
             },
             {
@@ -7781,9 +8184,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 100.0,
+              "score": 98.827986,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -7792,9 +8195,9 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 45500.0,
-              "score": 100.0,
+              "score": 98.827986,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2032"
             },
             {
@@ -7803,9 +8206,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 100.0,
+              "score": 98.827986,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -7814,7 +8217,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 45501.0,
-              "score": 99.995604,
+              "score": 98.823642,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -8042,6 +8445,17 @@
               "sourceSubmissionId": "1975"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 66334.0,
+              "score": 44.442658,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5-cc",
               "mode": "agent",
@@ -8228,6 +8642,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.998,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -8440,6 +8865,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.996774,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
@@ -8599,32 +9035,37 @@
           "testId": 17,
           "scale": "n93700",
           "threshold": 93700.0,
-          "record": 46850.0,
+          "record": 31235.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 31235.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 46850.0,
-              "score": 100.0,
+              "score": 56.253002,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -8633,9 +9074,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 46850.0,
-              "score": 100.0,
+              "score": 56.253002,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -8644,7 +9085,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 46851.0,
-              "score": 99.995731,
+              "score": 56.2506,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -8655,7 +9096,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 46851.0,
-              "score": 99.995731,
+              "score": 56.2506,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -8666,7 +9107,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 46851.0,
-              "score": 99.995731,
+              "score": 56.2506,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -8809,26 +9250,37 @@
           "testId": 18,
           "scale": "n99900",
           "threshold": 99900.0,
-          "record": 49950.0,
+          "record": 42011.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42011.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 49950.0,
-              "score": 100.0,
+              "score": 74.452432,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -8837,7 +9289,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 49951.0,
-              "score": 99.995996,
+              "score": 74.449451,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -8848,7 +9300,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 49951.0,
-              "score": 99.995996,
+              "score": 74.449451,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -8859,7 +9311,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49952.0,
-              "score": 99.991992,
+              "score": 74.44647,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -8870,7 +9322,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50053.0,
-              "score": 99.588013,
+              "score": 74.145698,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -9098,6 +9550,17 @@
               "sourceSubmissionId": "1975"
             },
             {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 54831.0,
+              "score": 81.609542,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5-cc",
               "mode": "agent",
@@ -9284,6 +9747,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
+            },
+            {
+              "model": "Sakana Fugu Ultra v2",
+              "modelKey": "sakana-fugu-ultra-v2",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.998,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "2929"
             },
             {
               "model": "GPT-6.2 Astra",
