@@ -23,7 +23,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 83.721709,
+      "score": 83.699189,
       "sourceCodeUrl": "./generated/interactive/submissions/2420.cpp",
       "inputTokens": 4409210,
       "cachedInputTokens": 3799006,
@@ -40,7 +40,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 79.846171,
+      "score": 79.743759,
       "sourceCodeUrl": "./generated/interactive/submissions/1948.cpp"
     },
     {
@@ -53,7 +53,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 85.557996,
+      "score": 85.528306,
       "sourceCodeUrl": "./generated/interactive/submissions/2050.cpp"
     },
     {
@@ -66,8 +66,25 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 85.164019,
+      "score": 85.135685,
       "sourceCodeUrl": "./generated/interactive/submissions/1997.cpp"
+    },
+    {
+      "submissionId": "3045",
+      "model": "Infix v1 Preview",
+      "modelKey": "infix-v1-preview",
+      "mode": "agent",
+      "harness": "Codex",
+      "successfulPoints": 20,
+      "validScoringPoints": 20,
+      "pointCount": 20,
+      "allPointsSuccessful": true,
+      "score": 73.466581,
+      "sourceCodeUrl": "./generated/interactive/submissions/3045.cpp",
+      "inputTokens": 2531472,
+      "cachedInputTokens": 2438912,
+      "outputTokens": 148536,
+      "rounds": 23
     },
     {
       "submissionId": "2478",
@@ -79,7 +96,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 87.22801,
+      "score": 87.187595,
       "sourceCodeUrl": "./generated/interactive/submissions/2478.cpp",
       "inputTokens": 368265,
       "cachedInputTokens": 343040,
@@ -3966,42 +3983,49 @@
       ]
     },
     "agent": {
-      "competitorCount": 5,
+      "competitorCount": 6,
       "competitors": [
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 85.557996
+          "problemScore": 85.528306
         },
         {
           "model": "GPT-6.2 Sol",
           "modelKey": "gpt-6.2-sol",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 85.164019
+          "problemScore": 85.135685
         },
         {
           "model": "Claude Opus 5.5",
           "modelKey": "claude-opus-5-5-cc",
           "mode": "agent",
           "harness": "Claude Code",
-          "problemScore": 83.721709
+          "problemScore": 83.699189
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "modelKey": "deepseek-v4.1-flash-1017",
           "mode": "agent",
           "harness": "DeepSeek Harness",
-          "problemScore": 79.846171
+          "problemScore": 79.743759
         },
         {
           "model": "Kimi K3.1 Pro",
           "modelKey": "kimi-k3.1-pro",
           "mode": "agent",
           "harness": "Kimi Code",
-          "problemScore": 87.22801
+          "problemScore": 87.187595
+        },
+        {
+          "model": "Infix v1 Preview",
+          "modelKey": "infix-v1-preview",
+          "mode": "agent",
+          "harness": "Codex",
+          "problemScore": 73.466581
         }
       ],
       "points": [
@@ -4033,6 +4057,12 @@
             {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
+              "mode": "agent",
+              "harness": "Codex"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "agent",
               "harness": "Codex"
             },
@@ -4087,6 +4117,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1997"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Kimi K3.1 Pro",
@@ -4133,6 +4174,12 @@
               "harness": "Codex"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex"
+            },
+            {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
               "mode": "agent",
@@ -4185,6 +4232,17 @@
               "sourceSubmissionId": "1997"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
               "mode": "agent",
@@ -4201,26 +4259,37 @@
           "testId": 3,
           "scale": "n997",
           "threshold": 10000.0,
-          "record": 177.0,
+          "record": 176.0,
           "metric": "operations",
           "recordHolders": [
             {
-              "model": "DeepSeek V4.1 Flash 1017",
-              "modelKey": "deepseek-v4.1-flash-1017",
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "agent",
-              "harness": "DeepSeek Harness"
+              "harness": "Codex"
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 176.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
             {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 177.0,
-              "score": 100.0,
+              "score": 99.979643,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1948"
             },
             {
@@ -4229,7 +4298,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 195.0,
-              "score": 99.633849,
+              "score": 99.613566,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2050"
@@ -4240,7 +4309,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 198.0,
-              "score": 99.572889,
+              "score": 99.552619,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1997"
@@ -4251,7 +4320,7 @@
               "mode": "agent",
               "harness": "Claude Code",
               "interactionCount": 200.0,
-              "score": 99.53226,
+              "score": 99.511997,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2420"
@@ -4262,7 +4331,7 @@
               "mode": "agent",
               "harness": "Kimi Code",
               "interactionCount": 217.0,
-              "score": 99.187243,
+              "score": 99.167051,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2478"
@@ -4273,26 +4342,37 @@
           "testId": 4,
           "scale": "n99991",
           "threshold": 10000.0,
-          "record": 9607.0,
+          "record": 9606.0,
           "metric": "operations",
           "recordHolders": [
             {
-              "model": "DeepSeek V4.1 Flash 1017",
-              "modelKey": "deepseek-v4.1-flash-1017",
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "agent",
-              "harness": "DeepSeek Harness"
+              "harness": "Codex"
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
             {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 9607.0,
-              "score": 100.0,
+              "score": 99.49303,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1948"
             },
             {
@@ -4301,7 +4381,7 @@
               "mode": "agent",
               "harness": "Kimi Code",
               "interactionCount": 9755.0,
-              "score": 38.863962,
+              "score": 38.666933,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2478"
@@ -4312,7 +4392,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9791.0,
-              "score": 28.281828,
+              "score": 28.138447,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2050"
@@ -4323,7 +4403,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9796.0,
-              "score": 26.944817,
+              "score": 26.808215,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1997"
@@ -4334,7 +4414,7 @@
               "mode": "agent",
               "harness": "Claude Code",
               "interactionCount": 9819.0,
-              "score": 21.211533,
+              "score": 21.103996,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2420"
@@ -4410,6 +4490,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1432.0,
+              "score": 73.528222,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             }
           ]
         },
@@ -4482,6 +4573,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1427.0,
+              "score": 73.658288,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             }
           ]
         },
@@ -4549,6 +4651,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2050"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 5137.0,
+              "score": 99.958886,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Kimi K3.1 Pro",
@@ -4623,6 +4736,17 @@
               "sourceSubmissionId": "2050"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 3574.0,
+              "score": 99.968884,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
               "mode": "agent",
@@ -4639,26 +4763,37 @@
           "testId": 9,
           "scale": "n100000",
           "threshold": 10000.0,
-          "record": 9607.0,
+          "record": 9606.0,
           "metric": "operations",
           "recordHolders": [
             {
-              "model": "DeepSeek V4.1 Flash 1017",
-              "modelKey": "deepseek-v4.1-flash-1017",
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "agent",
-              "harness": "DeepSeek Harness"
+              "harness": "Codex"
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
             {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 9607.0,
-              "score": 100.0,
+              "score": 99.49303,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1948"
             },
             {
@@ -4667,7 +4802,7 @@
               "mode": "agent",
               "harness": "Kimi Code",
               "interactionCount": 9755.0,
-              "score": 38.863962,
+              "score": 38.666933,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2478"
@@ -4678,7 +4813,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9791.0,
-              "score": 28.281828,
+              "score": 28.138447,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2050"
@@ -4689,7 +4824,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9796.0,
-              "score": 26.944817,
+              "score": 26.808215,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1997"
@@ -4700,7 +4835,7 @@
               "mode": "agent",
               "harness": "Claude Code",
               "interactionCount": 9819.0,
-              "score": 21.211533,
+              "score": 21.103996,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2420"
@@ -4782,6 +4917,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2478"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1421.0,
+              "score": 74.640551,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             }
           ]
         },
@@ -4789,26 +4935,37 @@
           "testId": 11,
           "scale": "n99991",
           "threshold": 10000.0,
-          "record": 9607.0,
+          "record": 9606.0,
           "metric": "operations",
           "recordHolders": [
             {
-              "model": "DeepSeek V4.1 Flash 1017",
-              "modelKey": "deepseek-v4.1-flash-1017",
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "agent",
-              "harness": "DeepSeek Harness"
+              "harness": "Codex"
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
             {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 9607.0,
-              "score": 100.0,
+              "score": 99.49303,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1948"
             },
             {
@@ -4817,7 +4974,7 @@
               "mode": "agent",
               "harness": "Kimi Code",
               "interactionCount": 9755.0,
-              "score": 38.863962,
+              "score": 38.666933,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2478"
@@ -4828,7 +4985,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9791.0,
-              "score": 28.281828,
+              "score": 28.138447,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2050"
@@ -4839,7 +4996,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9796.0,
-              "score": 26.944817,
+              "score": 26.808215,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1997"
@@ -4850,7 +5007,7 @@
               "mode": "agent",
               "harness": "Claude Code",
               "interactionCount": 9819.0,
-              "score": 21.211533,
+              "score": 21.103996,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2420"
@@ -4926,6 +5083,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1424.0,
+              "score": 73.739374,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             }
           ]
         },
@@ -5010,6 +5178,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1423.0,
+              "score": 73.741803,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             }
           ]
         },
@@ -5082,6 +5261,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 2644.0,
+              "score": 71.985537,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             }
           ]
         },
@@ -5154,6 +5344,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1482.0,
+              "score": 74.329529,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             }
           ]
         },
@@ -5215,6 +5416,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2478"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9231.0,
+              "score": 2.638737,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "DeepSeek V4.1 Flash 1017",
@@ -5289,6 +5501,17 @@
               "sourceSubmissionId": "2478"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9336.0,
+              "score": 6.711799,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
@@ -5359,6 +5582,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2420"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9411.0,
+              "score": 39.939145,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "DeepSeek V4.1 Flash 1017",
@@ -5433,6 +5667,17 @@
               "sourceSubmissionId": "2478"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 8933.0,
+              "score": 4.490864,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
@@ -5449,26 +5694,37 @@
           "testId": 20,
           "scale": "n100000",
           "threshold": 10000.0,
-          "record": 9607.0,
+          "record": 9606.0,
           "metric": "operations",
           "recordHolders": [
             {
-              "model": "DeepSeek V4.1 Flash 1017",
-              "modelKey": "deepseek-v4.1-flash-1017",
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "agent",
-              "harness": "DeepSeek Harness"
+              "harness": "Codex"
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
             {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 9607.0,
-              "score": 100.0,
+              "score": 99.49303,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1948"
             },
             {
@@ -5477,7 +5733,7 @@
               "mode": "agent",
               "harness": "Kimi Code",
               "interactionCount": 9755.0,
-              "score": 38.863962,
+              "score": 38.666933,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2478"
@@ -5488,7 +5744,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9791.0,
-              "score": 28.281828,
+              "score": 28.138447,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2050"
@@ -5499,7 +5755,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 9796.0,
-              "score": 26.944817,
+              "score": 26.808215,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1997"
@@ -5510,7 +5766,7 @@
               "mode": "agent",
               "harness": "Claude Code",
               "interactionCount": 9819.0,
-              "score": 21.211533,
+              "score": 21.103996,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2420"
@@ -5520,7 +5776,7 @@
       ]
     },
     "combined": {
-      "competitorCount": 19,
+      "competitorCount": 20,
       "competitors": [
         {
           "model": "GPT-6.2 Astra",
@@ -5628,6 +5884,13 @@
           "problemScore": 70.808991
         },
         {
+          "model": "Infix v1 Preview",
+          "modelKey": "infix-v1-preview",
+          "mode": "agent",
+          "harness": "Codex",
+          "problemScore": 57.502394
+        },
+        {
           "model": "ERNIE 5.5 Flash Preview",
           "modelKey": "ernie-5.5-flash-preview",
           "mode": "direct",
@@ -5723,6 +5986,12 @@
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
               "harness": null
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex"
             },
             {
               "model": "Infix v1 Preview",
@@ -5877,6 +6146,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1864"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Infix v1 Preview",
@@ -6043,6 +6323,12 @@
             {
               "model": "Infix v1 Preview",
               "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "direct",
               "harness": null
             },
@@ -6182,6 +6468,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "1864"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Infix v1 Preview",
@@ -6337,6 +6634,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2791"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 176.0,
+              "score": 99.938953,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Sakana Fugu Ultra v2",
@@ -6563,6 +6871,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2791"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 0.158484,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Sakana Fugu Ultra v2",
@@ -6945,6 +7264,17 @@
               "sourceSubmissionId": "2977"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1432.0,
+              "score": 73.528222,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -7171,6 +7501,17 @@
               "sourceSubmissionId": "2977"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1427.0,
+              "score": 73.658288,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -7351,6 +7692,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2050"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 5137.0,
+              "score": 41.465278,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Qwen4 Max",
@@ -7535,6 +7887,17 @@
               "sourceSubmissionId": "1864"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 3574.0,
+              "score": 86.232158,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
               "mode": "direct",
@@ -7693,6 +8056,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2791"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 0.158484,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Sakana Fugu Ultra v2",
@@ -8075,6 +8449,17 @@
               "sourceSubmissionId": "2977"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1421.0,
+              "score": 74.610494,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -8117,6 +8502,12 @@
           "metric": "operations",
           "recordHolders": [
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -8124,6 +8515,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
             {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
@@ -8533,6 +8935,17 @@
               "sourceSubmissionId": "2977"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1424.0,
+              "score": 73.739374,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -8783,6 +9196,17 @@
               "sourceSubmissionId": "2977"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1423.0,
+              "score": 73.741803,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -8974,6 +9398,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 2644.0,
+              "score": 71.985537,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Qwen4 Max",
@@ -9200,6 +9635,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1948"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 1482.0,
+              "score": 73.568061,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "Qwen4 Max",
@@ -9439,6 +9885,17 @@
               "sourceSubmissionId": "2910"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9231.0,
+              "score": 1.691363,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
@@ -9654,6 +10111,17 @@
               "sourceSubmissionId": "2910"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9336.0,
+              "score": 0.769996,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
@@ -9867,6 +10335,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1864"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9411.0,
+              "score": 0.410503,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
             },
             {
               "model": "DeepSeek V4.1 Flash 1017",
@@ -10106,6 +10585,17 @@
               "sourceSubmissionId": "2791"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 8933.0,
+              "score": 4.390885,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3045"
+            },
+            {
               "model": "DeepSeek V4.1 Flash 1017",
               "modelKey": "deepseek-v4.1-flash-1017",
               "mode": "agent",
@@ -10181,6 +10671,12 @@
           "metric": "operations",
           "recordHolders": [
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -10188,6 +10684,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9606.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3045"
+            },
             {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",

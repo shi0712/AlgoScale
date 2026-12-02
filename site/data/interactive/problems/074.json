@@ -23,7 +23,7 @@
       "validScoringPoints": 25,
       "pointCount": 25,
       "allPointsSuccessful": true,
-      "score": 93.522416,
+      "score": 90.562651,
       "sourceCodeUrl": "./generated/interactive/submissions/2423.cpp",
       "inputTokens": 637690,
       "cachedInputTokens": 577537,
@@ -40,7 +40,7 @@
       "validScoringPoints": 25,
       "pointCount": 25,
       "allPointsSuccessful": true,
-      "score": 80.913187,
+      "score": 78.515778,
       "sourceCodeUrl": "./generated/interactive/submissions/1962.cpp"
     },
     {
@@ -53,7 +53,7 @@
       "validScoringPoints": 25,
       "pointCount": 25,
       "allPointsSuccessful": true,
-      "score": 91.113519,
+      "score": 88.153755,
       "sourceCodeUrl": "./generated/interactive/submissions/2065.cpp"
     },
     {
@@ -66,8 +66,25 @@
       "validScoringPoints": 25,
       "pointCount": 25,
       "allPointsSuccessful": true,
-      "score": 95.661133,
+      "score": 92.701368,
       "sourceCodeUrl": "./generated/interactive/submissions/2014.cpp"
+    },
+    {
+      "submissionId": "3024",
+      "model": "Infix v1 Preview",
+      "modelKey": "infix-v1-preview",
+      "mode": "agent",
+      "harness": "Codex",
+      "successfulPoints": 25,
+      "validScoringPoints": 25,
+      "pointCount": 25,
+      "allPointsSuccessful": true,
+      "score": 33.265083,
+      "sourceCodeUrl": "./generated/interactive/submissions/3024.cpp",
+      "inputTokens": 5163804,
+      "cachedInputTokens": 5023936,
+      "outputTokens": 112502,
+      "rounds": 68
     },
     {
       "submissionId": "2466",
@@ -79,7 +96,7 @@
       "validScoringPoints": 25,
       "pointCount": 25,
       "allPointsSuccessful": true,
-      "score": 97.163526,
+      "score": 93.582212,
       "sourceCodeUrl": "./generated/interactive/submissions/2466.cpp",
       "inputTokens": 1271494,
       "cachedInputTokens": 1222144,
@@ -5073,42 +5090,49 @@
       ]
     },
     "agent": {
-      "competitorCount": 5,
+      "competitorCount": 6,
       "competitors": [
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 91.113519
+          "problemScore": 88.153755
         },
         {
           "model": "GPT-6.2 Sol",
           "modelKey": "gpt-6.2-sol",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 95.661133
+          "problemScore": 92.701368
         },
         {
           "model": "Claude Opus 5.5",
           "modelKey": "claude-opus-5-5-cc",
           "mode": "agent",
           "harness": "Claude Code",
-          "problemScore": 93.522416
+          "problemScore": 90.562651
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "modelKey": "deepseek-v4.1-flash-1017",
           "mode": "agent",
           "harness": "DeepSeek Harness",
-          "problemScore": 80.913187
+          "problemScore": 78.515778
         },
         {
           "model": "Kimi K3.1 Pro",
           "modelKey": "kimi-k3.1-pro",
           "mode": "agent",
           "harness": "Kimi Code",
-          "problemScore": 97.163526
+          "problemScore": 93.582212
+        },
+        {
+          "model": "Infix v1 Preview",
+          "modelKey": "infix-v1-preview",
+          "mode": "agent",
+          "harness": "Codex",
+          "problemScore": 33.265083
         }
       ],
       "points": [
@@ -5205,6 +5229,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2466"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 6.0,
+              "score": 80.055402,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5295,6 +5330,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 7.0,
+              "score": 84.027778,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5367,6 +5413,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2466"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 8.0,
+              "score": 70.914127,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5439,6 +5496,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2014"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9.0,
+              "score": 66.551247,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5446,26 +5514,37 @@
           "testId": 5,
           "scale": "n536870915",
           "threshold": 40.0,
-          "record": 29.0,
+          "record": 6.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Kimi K3.1 Pro",
-              "modelKey": "kimi-k3.1-pro",
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "agent",
-              "harness": "Kimi Code"
+              "harness": "Codex"
             }
           ],
           "results": [
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 6.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3024"
+            },
             {
               "model": "Kimi K3.1 Pro",
               "modelKey": "kimi-k3.1-pro",
               "mode": "agent",
               "harness": "Kimi Code",
               "interactionCount": 29.0,
-              "score": 100.0,
+              "score": 10.467128,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2466"
             },
             {
@@ -5474,7 +5553,7 @@
               "mode": "agent",
               "harness": "Claude Code",
               "interactionCount": 30.0,
-              "score": 82.644628,
+              "score": 8.650519,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2423"
@@ -5485,7 +5564,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 30.0,
-              "score": 82.644628,
+              "score": 8.650519,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2065"
@@ -5496,7 +5575,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 30.0,
-              "score": 82.644628,
+              "score": 8.650519,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2014"
@@ -5507,7 +5586,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 31.0,
-              "score": 66.942149,
+              "score": 7.00692,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
@@ -5601,6 +5680,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.579255,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5691,6 +5781,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 49.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5769,6 +5870,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5841,6 +5953,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2466"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 4.499541,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -5931,6 +6054,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.780864,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6021,6 +6155,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.780864,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6111,6 +6256,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6189,6 +6345,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2014"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6279,6 +6446,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6369,6 +6547,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6465,6 +6654,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2466"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 49.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6555,6 +6755,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 32.0,
+              "score": 64.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6645,6 +6856,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 49.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6735,6 +6957,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 32.0,
+              "score": 44.444444,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6825,6 +7058,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 40.495868,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6915,6 +7159,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 32.0,
+              "score": 4.674945,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -6987,6 +7242,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.780864,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -7065,6 +7331,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.579255,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -7161,6 +7438,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2466"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 49.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -7233,13 +7521,24 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1962"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 40.495868,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         }
       ]
     },
     "combined": {
-      "competitorCount": 19,
+      "competitorCount": 20,
       "competitors": [
         {
           "model": "GPT-6.2 Astra",
@@ -7345,6 +7644,13 @@
           "mode": "direct",
           "harness": null,
           "problemScore": 82.233321
+        },
+        {
+          "model": "Infix v1 Preview",
+          "modelKey": "infix-v1-preview",
+          "mode": "agent",
+          "harness": "Codex",
+          "problemScore": 31.849115
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
@@ -7671,6 +7977,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2284"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 6.0,
+              "score": 80.055402,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             }
           ]
         },
@@ -7877,6 +8194,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2565"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 7.0,
+              "score": 79.547115,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "Qwen4 Max",
@@ -8124,6 +8452,17 @@
             {
               "model": "Infix v1 Preview",
               "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 8.0,
+              "score": 70.914127,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
               "mode": "direct",
               "harness": null,
               "interactionCount": 8.0,
@@ -8354,6 +8693,17 @@
               "sourceSubmissionId": "2565"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 9.0,
+              "score": 66.551247,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "NVIDIA Nemotron 3 Ultra 550B A55B",
               "modelKey": "nvidia-nemotron-3-ultra-550b-a55b",
               "mode": "direct",
@@ -8447,6 +8797,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2151"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 6.0,
+              "score": 84.441198,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "DeepSeek V4.1 Flash 1017",
@@ -8813,6 +9174,17 @@
               "sourceSubmissionId": "1962"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "ERNIE 5.5 Flash Preview",
               "modelKey": "ernie-5.5-flash-preview",
               "mode": "direct",
@@ -9055,6 +9427,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2936"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 40.495868,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -9318,6 +9701,17 @@
               "sourceSubmissionId": "2565"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -9537,6 +9931,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2151"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 4.499541,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -9800,6 +10205,17 @@
               "sourceSubmissionId": "2565"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.780864,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -10013,6 +10429,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2151"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.579255,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -10295,6 +10722,17 @@
               "sourceSubmissionId": "1962"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "ERNIE 5.5 Flash Preview",
               "modelKey": "ernie-5.5-flash-preview",
               "mode": "direct",
@@ -10562,6 +11000,17 @@
               "sourceSubmissionId": "2565"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -10811,6 +11260,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2936"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -11085,6 +11545,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2936"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.393352,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -11384,6 +11855,17 @@
               "sourceSubmissionId": "2565"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 49.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -11639,6 +12121,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2936"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 32.0,
+              "score": 64.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -11919,6 +12412,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2936"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 49.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -12207,6 +12711,17 @@
               "sourceSubmissionId": "2151"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 32.0,
+              "score": 44.444444,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "ERNIE 5.5 Flash Preview",
               "modelKey": "ernie-5.5-flash-preview",
               "mode": "direct",
@@ -12448,6 +12963,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2565"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 34.027778,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "GPT-OSS-120B",
@@ -12743,6 +13269,17 @@
               "sourceSubmissionId": "1962"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 32.0,
+              "score": 4.674945,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "ERNIE 5.5 Flash Preview",
               "modelKey": "ernie-5.5-flash-preview",
               "mode": "direct",
@@ -12986,6 +13523,17 @@
               "sourceSubmissionId": "2565"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.780864,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -13223,6 +13771,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2151"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 3.579255,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
@@ -13516,6 +14075,17 @@
               "sourceSubmissionId": "2565"
             },
             {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 49.0,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
+            },
+            {
               "model": "GPT-OSS-120B",
               "modelKey": "gpt-oss-120b",
               "mode": "direct",
@@ -13735,6 +14305,17 @@
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2936"
+            },
+            {
+              "model": "Infix v1 Preview",
+              "modelKey": "infix-v1-preview",
+              "mode": "agent",
+              "harness": "Codex",
+              "interactionCount": 33.0,
+              "score": 40.495868,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3024"
             },
             {
               "model": "ERNIE 5.5 Flash Preview",
