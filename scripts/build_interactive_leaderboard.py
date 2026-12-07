@@ -223,7 +223,7 @@ def build(raw: dict[str, Any]) -> dict[str, Any]:
 
         numeric_id = int(submission_id) if submission_id.isdigit() else 0
         quality = (
-            valid_scoring_points,
+            -1 if submission.get("judgeError") else valid_scoring_points,
             successful_points,
             -successful_interactions,
             numeric_id,
@@ -574,10 +574,13 @@ def build_problem_details(
                 ],
                 "sourceCodeUrl": submission_source_url(submission_id),
             }
+            if judge_error := submission.get("judgeError"):
+                published_submission["judgeError"] = judge_error
+                published_submission["score"] = None
             copy_usage_fields(submission, published_submission)
             numeric_id = int(submission_id) if submission_id.isdigit() else 0
             quality = (
-                valid_scoring_points,
+                -1 if judge_error else valid_scoring_points,
                 successful_points,
                 -successful_interactions,
                 numeric_id,
@@ -640,6 +643,8 @@ def build_submission_archive(details: dict[int, dict[str, Any]]) -> dict[str, An
                 "path": submission["sourceCodeUrl"],
             }
             copy_usage_fields(submission, entry)
+            if judge_error := submission.get("judgeError"):
+                entry["judgeError"] = judge_error
             entries.append(entry)
     return {
         "schemaVersion": 1,

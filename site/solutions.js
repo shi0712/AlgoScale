@@ -255,9 +255,13 @@ async function loadSource(entry) {
 function renderMetrics(entry) {
   const metrics = [];
   if (entry.kind === "interactive") {
-    metrics.push(["Problem score", Number(entry.score).toLocaleString("en-US", { maximumFractionDigits: 2 })]);
-    metrics.push(["Correct points", `${entry.successfulPoints}/${entry.pointCount}`]);
-    metrics.push(["Scoring points", `${entry.validScoringPoints}/${entry.pointCount}`]);
+    if (entry.judgeError) {
+      metrics.push(["UOJ verdict", entry.judgeError]);
+    } else {
+      metrics.push(["Problem score", Number(entry.score).toLocaleString("en-US", { maximumFractionDigits: 2 })]);
+      metrics.push(["Correct points", `${entry.successfulPoints}/${entry.pointCount}`]);
+      metrics.push(["Scoring points", `${entry.validScoringPoints}/${entry.pointCount}`]);
+    }
     if (entry.track === "agent") {
       if (entry.rounds != null) metrics.push(["Interaction rounds", entry.rounds]);
       if (entry.inputTokens != null) metrics.push(["Input tokens", entry.inputTokens]);

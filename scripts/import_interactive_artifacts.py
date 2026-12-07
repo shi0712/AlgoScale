@@ -232,6 +232,7 @@ def load_submission(
     source: SourceSpec,
     problem_versions: dict[int, str],
     accepted_only: bool,
+    include_judgment_failures: bool = False,
 ) -> dict[str, Any] | None:
     judgement = json.loads(judgement_path.read_text(encoding="utf-8"))
     result = judgement.get("result", {})
@@ -249,19 +250,27 @@ def load_submission(
             f"{judgement_path}: problem #{problem_id} is not in interactive-results.json"
         )
     details = result.get("details") or ""
-    if METRIC_PREFIX not in details:
+    judge_error = result.get("error")
+    source_only = (
+        include_judgment_failures
+        and judge_error == "Judgment Failed"
+        and judgement_path.with_name("answer.cpp").is_file()
+    )
+    if METRIC_PREFIX not in details and not source_only:
         return None
-    try:
-        tests = ET.fromstring(details)
-    except ET.ParseError as error:
-        raise ImportError(f"{judgement_path}: invalid test details XML") from error
-    points = [
-        point
-        for test in tests.findall("test")
-        if (point := point_from_test(test)) is not None
-    ]
-    if not points:
-        raise ImportError(f"{judgement_path}: no test results")
+    points = []
+    if not source_only:
+        try:
+            tests = ET.fromstring(details)
+        except ET.ParseError as error:
+            raise ImportError(f"{judgement_path}: invalid test details XML") from error
+        points = [
+            point
+            for test in tests.findall("test")
+            if (point := point_from_test(test)) is not None
+        ]
+        if not points:
+            raise ImportError(f"{judgement_path}: no test results")
     submission: dict[str, Any] = {
         "submissionId": submission_id,
         "uojScore": overall_score,
@@ -272,6 +281,8 @@ def load_submission(
         "mode": source.mode,
         "points": points,
     }
+    if source_only:
+        submission["judgeError"] = judge_error
     if source.mode == "agent":
         submission["harness"] = source.harness
     submission.update(usage_from_result(judgement_path, source.mode))
@@ -309,6 +320,11 @@ def main() -> None:
         default=[],
         help="only import UOJ score-100 submissions for this model key",
     )
+    parser.add_argument(
+        "--include-judgment-failures",
+        action="store_true",
+        help="archive submitted code when the judge fails without a score",
+    )
     args = parser.parse_args()
 
     payload = json.loads(args.input.read_text(encoding="utf-8"))
@@ -331,6 +347,7 @@ def main() -> None:
                 source,
                 problem_versions,
                 source.model_key in accepted_only_model_keys,
+                args.include_judgment_failures,
             )
             if submission is None:
                 continue

@@ -30,6 +30,7 @@ function fail(message) {
 
 function renderUsage(submission) {
   const metrics = [];
+  if (submission.judgeError) metrics.push(["UOJ verdict", submission.judgeError]);
   if (submission.mode === "agent") {
     if (submission.rounds != null) metrics.push(["Interaction rounds", submission.rounds]);
     if (submission.inputTokens != null) metrics.push(["Input tokens", submission.inputTokens]);

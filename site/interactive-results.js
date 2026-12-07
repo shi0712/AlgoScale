@@ -111,15 +111,18 @@ function renderSubmissionCard(submission) {
       ? `Agent · ${submission.harness || "Unspecified harness"}`
       : "Direct"),
   );
-  const status = submission.allPointsSuccessful ? "All points correct" : "Partial result";
-  head.append(identity, element("span", `status-pill ${submission.allPointsSuccessful ? "record" : "valid"}`, status));
+  const status = submission.judgeError || (submission.allPointsSuccessful ? "All points correct" : "Partial result");
+  const statusClass = submission.judgeError ? "missing" : submission.allPointsSuccessful ? "record" : "valid";
+  head.append(identity, element("span", `status-pill ${statusClass}`, status));
 
   const meta = element("div", "submission-meta");
-  meta.append(
-    element("span", "", `UOJ #${submission.submissionId}`),
-    element("span", "", `${formatNumber(submission.successfulPoints)}/${formatNumber(submission.pointCount)} correct points`),
-    element("span", "", `${formatNumber(submission.validScoringPoints)}/${formatNumber(submission.pointCount)} scoring points`),
-  );
+  meta.append(element("span", "", `UOJ #${submission.submissionId}`));
+  if (!submission.judgeError) {
+    meta.append(
+      element("span", "", `${formatNumber(submission.successfulPoints)}/${formatNumber(submission.pointCount)} correct points`),
+      element("span", "", `${formatNumber(submission.validScoringPoints)}/${formatNumber(submission.pointCount)} scoring points`),
+    );
+  }
   if (submission.mode === "agent") {
     if (submission.rounds != null) meta.append(element("span", "", `${formatNumber(submission.rounds)} rounds`));
     if (submission.inputTokens != null) meta.append(element("span", "", `${formatNumber(submission.inputTokens)} input tokens`));
