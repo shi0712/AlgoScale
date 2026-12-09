@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "status": "Preliminary",
   "problem": {
     "problemId": 82,
@@ -160,6 +160,20 @@
       "outputTokens": 55968
     },
     {
+      "submissionId": "3442",
+      "model": "Gemini 4 Neon",
+      "modelKey": "gemini-4-neon",
+      "mode": "direct",
+      "harness": null,
+      "successfulPoints": 20,
+      "validScoringPoints": 20,
+      "pointCount": 20,
+      "allPointsSuccessful": true,
+      "score": 93.497712,
+      "sourceCodeUrl": "./generated/interactive/submissions/3442.cpp",
+      "outputTokens": 2269
+    },
+    {
       "submissionId": "1941",
       "model": "GPT-6.2 Astra",
       "modelKey": "gpt-6.2-astra",
@@ -169,7 +183,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 68.164852,
+      "score": 65.593327,
       "sourceCodeUrl": "./generated/interactive/submissions/1941.cpp",
       "outputTokens": 8317
     },
@@ -183,7 +197,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 90.653182,
+      "score": 88.081709,
       "sourceCodeUrl": "./generated/interactive/submissions/1846.cpp",
       "outputTokens": 18608
     },
@@ -267,7 +281,7 @@
       "validScoringPoints": 20,
       "pointCount": 20,
       "allPointsSuccessful": true,
-      "score": 90.753893,
+      "score": 87.961288,
       "sourceCodeUrl": "./generated/interactive/submissions/2929.cpp",
       "outputTokens": 194787
     },
@@ -289,28 +303,35 @@
   ],
   "scopes": {
     "direct": {
-      "competitorCount": 16,
+      "competitorCount": 17,
       "competitors": [
         {
           "model": "GPT-6.2 Sol",
           "modelKey": "gpt-6.2-sol",
           "mode": "direct",
           "harness": null,
-          "problemScore": 90.653182
+          "problemScore": 88.081709
         },
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "direct",
           "harness": null,
-          "problemScore": 68.164852
+          "problemScore": 65.593327
         },
         {
           "model": "Sakana Fugu Ultra v2",
           "modelKey": "sakana-fugu-ultra-v2",
           "mode": "direct",
           "harness": null,
-          "problemScore": 90.753893
+          "problemScore": 87.961288
+        },
+        {
+          "model": "Gemini 4 Neon",
+          "modelKey": "gemini-4-neon",
+          "mode": "direct",
+          "harness": null,
+          "problemScore": 93.497712
         },
         {
           "model": "Claude Opus 5.5",
@@ -431,6 +452,12 @@
               "harness": null
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
@@ -512,6 +539,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2564"
+            },
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 0.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -707,6 +745,17 @@
               "sourceSubmissionId": "2929"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 3613.0,
+              "score": 78.909056,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Claude Opus 5.5",
               "modelKey": "claude-opus-5-5",
               "mode": "direct",
@@ -855,26 +904,37 @@
           "testId": 3,
           "scale": "n23000",
           "threshold": 23000.0,
-          "record": 7671.0,
+          "record": 7670.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 7670.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 7671.0,
-              "score": 100.0,
+              "score": 99.986954,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -883,7 +943,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 11500.0,
-              "score": 56.281807,
+              "score": 56.274464,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -894,7 +954,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 11501.0,
-              "score": 56.272019,
+              "score": 56.264678,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -1052,6 +1112,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -1065,6 +1131,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
@@ -1247,32 +1324,37 @@
           "testId": 5,
           "scale": "n77000",
           "threshold": 77000.0,
-          "record": 38500.0,
+          "record": 37336.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 37336.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 38500.0,
-              "score": 100.0,
+              "score": 94.21682,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -1281,9 +1363,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 38500.0,
-              "score": 100.0,
+              "score": 94.21682,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -1292,7 +1374,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 42159.0,
-              "score": 81.895448,
+              "score": 77.159287,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2929"
@@ -1446,26 +1528,37 @@
           "testId": 6,
           "scale": "n96000",
           "threshold": 96000.0,
-          "record": 46893.0,
+          "record": 44889.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 44889.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 46893.0,
-              "score": 100.0,
+              "score": 92.311977,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -1474,7 +1567,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 48000.0,
-              "score": 95.542295,
+              "score": 88.196981,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -1485,7 +1578,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 48001.0,
-              "score": 95.538314,
+              "score": 88.193306,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -1679,6 +1772,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 66668.0,
+              "score": 44.440889,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -1842,6 +1946,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -1855,6 +1965,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
@@ -2037,32 +2158,37 @@
           "testId": 9,
           "scale": "n88000",
           "threshold": 88000.0,
-          "record": 44000.0,
+          "record": 42185.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42185.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 44000.0,
-              "score": 100.0,
+              "score": 92.233772,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -2071,9 +2197,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 44000.0,
-              "score": 100.0,
+              "score": 92.233772,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -2082,7 +2208,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49541.0,
-              "score": 76.399519,
+              "score": 70.466158,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2929"
@@ -2236,26 +2362,37 @@
           "testId": 10,
           "scale": "n99000",
           "threshold": 99000.0,
-          "record": 33811.0,
+          "record": 29020.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 29020.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 33811.0,
-              "score": 100.0,
+              "score": 86.776227,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -2264,7 +2401,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49500.0,
-              "score": 57.65829,
+              "score": 50.033689,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -2275,7 +2412,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49501.0,
-              "score": 57.655961,
+              "score": 50.031667,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -2429,26 +2566,37 @@
           "testId": 11,
           "scale": "n100000",
           "threshold": 100000.0,
-          "record": 41977.0,
+          "record": 41050.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 41050.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 41977.0,
-              "score": 100.0,
+              "score": 96.87969,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -2457,7 +2605,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 74.257385,
+              "score": 71.940324,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -2468,7 +2616,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50001.0,
-              "score": 74.254414,
+              "score": 71.937446,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -2626,6 +2774,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -2639,6 +2793,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
@@ -2821,26 +2986,37 @@
           "testId": 13,
           "scale": "n91000",
           "threshold": 91000.0,
-          "record": 45231.0,
+          "record": 42276.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42276.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 45231.0,
-              "score": 100.0,
+              "score": 88.238269,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -2849,7 +3025,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 98.827986,
+              "score": 87.204104,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -2860,7 +3036,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 98.827986,
+              "score": 87.204104,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -3054,6 +3230,17 @@
               "sourceSubmissionId": "1846"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 65537.0,
+              "score": 46.604293,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -3217,6 +3404,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -3230,6 +3423,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
@@ -3416,6 +3620,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -3429,6 +3639,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
@@ -3615,6 +3836,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -3622,6 +3849,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 31235.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
@@ -3804,26 +4042,37 @@
           "testId": 18,
           "scale": "n99900",
           "threshold": 99900.0,
-          "record": 42011.0,
+          "record": 40428.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 40428.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 42011.0,
-              "score": 100.0,
+              "score": 94.747336,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -3832,7 +4081,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49950.0,
-              "score": 74.452432,
+              "score": 70.541696,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -3843,7 +4092,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49952.0,
-              "score": 74.44647,
+              "score": 70.536047,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -3997,32 +4246,37 @@
           "testId": 19,
           "scale": "n100000",
           "threshold": 100000.0,
-          "record": 50000.0,
+          "record": 48687.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 48687.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 94.947863,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -4031,9 +4285,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 94.947863,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -4042,7 +4296,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 54831.0,
-              "score": 81.609542,
+              "score": 77.486517,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2929"
@@ -4200,6 +4454,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -4213,6 +4473,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
@@ -6259,21 +6530,21 @@
       ]
     },
     "combined": {
-      "competitorCount": 22,
+      "competitorCount": 23,
       "competitors": [
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 88.265525
+          "problemScore": 85.694029
         },
         {
           "model": "GPT-6.2 Sol",
           "modelKey": "gpt-6.2-sol",
           "mode": "agent",
           "harness": "Codex",
-          "problemScore": 90.640898
+          "problemScore": 88.070215
         },
         {
           "model": "Claude Opus 5.5",
@@ -6287,28 +6558,35 @@
           "modelKey": "gpt-6.2-sol",
           "mode": "direct",
           "harness": null,
-          "problemScore": 90.652229
+          "problemScore": 88.080755
         },
         {
           "model": "GPT-6.2 Astra",
           "modelKey": "gpt-6.2-astra",
           "mode": "direct",
           "harness": null,
-          "problemScore": 68.164613
+          "problemScore": 65.593089
         },
         {
           "model": "Sakana Fugu Ultra v2",
           "modelKey": "sakana-fugu-ultra-v2",
           "mode": "direct",
           "harness": null,
-          "problemScore": 90.75294
+          "problemScore": 87.960335
+        },
+        {
+          "model": "Gemini 4 Neon",
+          "modelKey": "gemini-4-neon",
+          "mode": "direct",
+          "harness": null,
+          "problemScore": 93.496759
         },
         {
           "model": "DeepSeek V4.1 Flash 1017",
           "modelKey": "deepseek-v4.1-flash-1017",
           "mode": "agent",
           "harness": "DeepSeek Harness",
-          "problemScore": 55.658056
+          "problemScore": 53.086643
         },
         {
           "model": "Claude Opus 5.5",
@@ -6449,6 +6727,12 @@
               "harness": null
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "agent",
@@ -6565,6 +6849,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2564"
+            },
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 0.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
             },
             {
               "model": "GPT-6.2 Astra",
@@ -6837,6 +7132,17 @@
               "sourceSubmissionId": "2929"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 3613.0,
+              "score": 78.909056,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "agent",
@@ -7029,26 +7335,37 @@
           "testId": 3,
           "scale": "n23000",
           "threshold": 23000.0,
-          "record": 7671.0,
+          "record": 7670.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 7670.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 7671.0,
-              "score": 100.0,
+              "score": 99.986954,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -7057,7 +7374,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 11500.0,
-              "score": 56.281807,
+              "score": 56.274464,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -7068,7 +7385,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 11501.0,
-              "score": 56.272019,
+              "score": 56.264678,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -7079,7 +7396,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 11501.0,
-              "score": 56.272019,
+              "score": 56.264678,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -7090,7 +7407,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 11501.0,
-              "score": 56.272019,
+              "score": 56.264678,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -7101,7 +7418,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 11501.0,
-              "score": 56.272019,
+              "score": 56.264678,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -7326,6 +7643,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2032"
+            },
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.996,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
             },
             {
               "model": "GPT-6.2 Sol",
@@ -7553,44 +7881,37 @@
           "testId": 5,
           "scale": "n77000",
           "threshold": 77000.0,
-          "record": 38500.0,
+          "record": 37336.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 37336.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 38500.0,
-              "score": 100.0,
+              "score": 94.21682,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2081"
             },
             {
@@ -7599,9 +7920,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 38500.0,
-              "score": 100.0,
+              "score": 94.21682,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -7610,9 +7931,9 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 38500.0,
-              "score": 100.0,
+              "score": 94.21682,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2032"
             },
             {
@@ -7621,9 +7942,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 38500.0,
-              "score": 100.0,
+              "score": 94.21682,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -7632,7 +7953,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 38501.0,
-              "score": 99.994805,
+              "score": 94.211925,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -7643,7 +7964,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 42159.0,
-              "score": 81.895448,
+              "score": 77.159287,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2929"
@@ -7830,26 +8151,37 @@
           "testId": 6,
           "scale": "n96000",
           "threshold": 96000.0,
-          "record": 46893.0,
+          "record": 44889.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 44889.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 46893.0,
-              "score": 100.0,
+              "score": 92.311977,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -7858,7 +8190,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 48000.0,
-              "score": 95.542295,
+              "score": 88.196981,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -7869,7 +8201,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 48000.0,
-              "score": 95.542295,
+              "score": 88.196981,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -7880,7 +8212,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 48001.0,
-              "score": 95.538314,
+              "score": 88.193306,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -7891,7 +8223,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 48001.0,
-              "score": 95.538314,
+              "score": 88.193306,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -7902,7 +8234,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 48001.0,
-              "score": 95.538314,
+              "score": 88.193306,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -8162,6 +8494,17 @@
               "sourceSubmissionId": "2032"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 66668.0,
+              "score": 44.440889,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -8394,6 +8737,17 @@
               "sourceSubmissionId": "2032"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.996923,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -8619,44 +8973,37 @@
           "testId": 9,
           "scale": "n88000",
           "threshold": 88000.0,
-          "record": 44000.0,
+          "record": 42185.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42185.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 44000.0,
-              "score": 100.0,
+              "score": 92.233772,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2081"
             },
             {
@@ -8665,9 +9012,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 44000.0,
-              "score": 100.0,
+              "score": 92.233772,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -8676,9 +9023,9 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 44000.0,
-              "score": 100.0,
+              "score": 92.233772,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2032"
             },
             {
@@ -8687,9 +9034,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 44000.0,
-              "score": 100.0,
+              "score": 92.233772,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -8698,7 +9045,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 44001.0,
-              "score": 99.995455,
+              "score": 92.22958,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -8709,7 +9056,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49541.0,
-              "score": 76.399519,
+              "score": 70.466158,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2929"
@@ -8896,26 +9243,37 @@
           "testId": 10,
           "scale": "n99000",
           "threshold": 99000.0,
-          "record": 33811.0,
+          "record": 29020.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 29020.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 33811.0,
-              "score": 100.0,
+              "score": 86.776227,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -8924,7 +9282,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49500.0,
-              "score": 57.65829,
+              "score": 50.033689,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -8935,7 +9293,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 49501.0,
-              "score": 57.655961,
+              "score": 50.031667,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -8946,7 +9304,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 49501.0,
-              "score": 57.655961,
+              "score": 50.031667,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -8957,7 +9315,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 49501.0,
-              "score": 57.655961,
+              "score": 50.031667,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -8968,7 +9326,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49501.0,
-              "score": 57.655961,
+              "score": 50.031667,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -9155,26 +9513,37 @@
           "testId": 11,
           "scale": "n100000",
           "threshold": 100000.0,
-          "record": 41977.0,
+          "record": 41050.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 41050.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 41977.0,
-              "score": 100.0,
+              "score": 96.87969,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -9183,7 +9552,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 74.257385,
+              "score": 71.940324,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -9194,7 +9563,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 50001.0,
-              "score": 74.254414,
+              "score": 71.937446,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -9205,7 +9574,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50001.0,
-              "score": 74.254414,
+              "score": 71.937446,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -9216,7 +9585,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50001.0,
-              "score": 74.254414,
+              "score": 71.937446,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -9227,7 +9596,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50001.0,
-              "score": 74.254414,
+              "score": 71.937446,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -9452,6 +9821,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2032"
+            },
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.995238,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
             },
             {
               "model": "GPT-6.2 Sol",
@@ -9679,26 +10059,37 @@
           "testId": 13,
           "scale": "n91000",
           "threshold": 91000.0,
-          "record": 45231.0,
+          "record": 42276.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 42276.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 45231.0,
-              "score": 100.0,
+              "score": 88.238269,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -9707,7 +10098,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 45500.0,
-              "score": 98.827986,
+              "score": 87.204104,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -9718,7 +10109,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 98.827986,
+              "score": 87.204104,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -9729,7 +10120,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 45500.0,
-              "score": 98.827986,
+              "score": 87.204104,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -9740,7 +10131,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 45500.0,
-              "score": 98.827986,
+              "score": 87.204104,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -9751,7 +10142,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 45501.0,
-              "score": 98.823642,
+              "score": 87.200271,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -10023,6 +10414,17 @@
               "sourceSubmissionId": "1975"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 65537.0,
+              "score": 46.604293,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -10253,6 +10655,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2032"
+            },
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.998,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
             },
             {
               "model": "GPT-6.2 Sol",
@@ -10520,6 +10933,17 @@
               "sourceSubmissionId": "2032"
             },
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.996774,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Sol",
               "modelKey": "gpt-6.2-sol",
               "mode": "direct",
@@ -10749,6 +11173,12 @@
           "metric": "queries",
           "recordHolders": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
@@ -10756,6 +11186,17 @@
             }
           ],
           "results": [
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 31235.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
             {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
@@ -11004,26 +11445,37 @@
           "testId": 18,
           "scale": "n99900",
           "threshold": 99900.0,
-          "record": 42011.0,
+          "record": 40428.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "Sakana Fugu Ultra v2",
-              "modelKey": "sakana-fugu-ultra-v2",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 40428.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "Sakana Fugu Ultra v2",
               "modelKey": "sakana-fugu-ultra-v2",
               "mode": "direct",
               "harness": null,
               "interactionCount": 42011.0,
-              "score": 100.0,
+              "score": 94.747336,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2929"
             },
             {
@@ -11032,7 +11484,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49950.0,
-              "score": 74.452432,
+              "score": 70.541696,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1941"
@@ -11043,7 +11495,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 49951.0,
-              "score": 74.449451,
+              "score": 70.538872,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -11054,7 +11506,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 49951.0,
-              "score": 74.449451,
+              "score": 70.538872,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2081"
@@ -11065,7 +11517,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 49952.0,
-              "score": 74.44647,
+              "score": 70.536047,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1846"
@@ -11076,7 +11528,7 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50053.0,
-              "score": 74.145698,
+              "score": 70.251073,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2032"
@@ -11263,44 +11715,37 @@
           "testId": 19,
           "scale": "n100000",
           "threshold": 100000.0,
-          "record": 50000.0,
+          "record": 48687.0,
           "metric": "queries",
           "recordHolders": [
             {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Astra",
-              "modelKey": "gpt-6.2-astra",
-              "mode": "direct",
-              "harness": null
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
-              "mode": "agent",
-              "harness": "Codex"
-            },
-            {
-              "model": "GPT-6.2 Sol",
-              "modelKey": "gpt-6.2-sol",
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
               "mode": "direct",
               "harness": null
             }
           ],
           "results": [
             {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 48687.0,
+              "score": 100.0,
+              "valid": true,
+              "isRecord": true,
+              "sourceSubmissionId": "3442"
+            },
+            {
               "model": "GPT-6.2 Astra",
               "modelKey": "gpt-6.2-astra",
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 94.947863,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2081"
             },
             {
@@ -11309,9 +11754,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 94.947863,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1941"
             },
             {
@@ -11320,9 +11765,9 @@
               "mode": "agent",
               "harness": "Codex",
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 94.947863,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "2032"
             },
             {
@@ -11331,9 +11776,9 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 50000.0,
-              "score": 100.0,
+              "score": 94.947863,
               "valid": true,
-              "isRecord": true,
+              "isRecord": false,
               "sourceSubmissionId": "1846"
             },
             {
@@ -11342,7 +11787,7 @@
               "mode": "agent",
               "harness": "DeepSeek Harness",
               "interactionCount": 50001.0,
-              "score": 99.996,
+              "score": 94.944065,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "1975"
@@ -11353,7 +11798,7 @@
               "mode": "direct",
               "harness": null,
               "interactionCount": 54831.0,
-              "score": 81.609542,
+              "score": 77.486517,
               "valid": true,
               "isRecord": false,
               "sourceSubmissionId": "2929"
@@ -11578,6 +12023,17 @@
               "valid": true,
               "isRecord": true,
               "sourceSubmissionId": "2032"
+            },
+            {
+              "model": "Gemini 4 Neon",
+              "modelKey": "gemini-4-neon",
+              "mode": "direct",
+              "harness": null,
+              "interactionCount": 5.0,
+              "score": 99.998,
+              "valid": true,
+              "isRecord": false,
+              "sourceSubmissionId": "3442"
             },
             {
               "model": "GPT-6.2 Sol",
