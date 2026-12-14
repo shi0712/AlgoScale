@@ -65,5 +65,5 @@ There is only one undirected edge. The condition holds whenever at least one dir
 - $G$ is connected.
 - The $m$ random edge outcomes are independent, with probability $1/4$ for each of the four outcomes.
 
-- Time limit: 25 seconds.
+- Time limit: 10 seconds.
 - Memory limit: 256 MB.
