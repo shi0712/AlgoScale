@@ -209,7 +209,7 @@ function renderStandardLeaderboard(data) {
     )).length;
     return { solved, total: scope.length, passRate: scope.length ? (solved * 100) / scope.length : 0 };
   };
-  const rows = entriesForTrack(data).map((entry) => ({
+  const rows = entriesForTrack(data).filter(isModelVisible).map((entry) => ({
     ...entry,
     overall: score(entry, entry.mode, standardProblems),
     domains: Object.fromEntries(
@@ -275,7 +275,10 @@ function renderStandardLeaderboard(data) {
 function renderInteractiveLeaderboard(data) {
   const board = data.boards[state.track] || { problemCount: 0, pointCount: 0, rows: [] };
   const categories = data.categories || [];
-  const rows = [...(board.rows || [])].sort((a, b) => Number(b.score) - Number(a.score));
+  const rows = (board.rows || []).filter(isModelVisible).map((row) => ({ ...row }))
+    .sort((a, b) => Number(b.score) - Number(a.score));
+  // Close gaps in the displayed ranks while preserving the published tie groups.
+  competitionRanks(rows, (entry) => entry.rank);
   const headings = [
     element("th", "leaderboard-rank-heading", "Rank"),
     element("th", "leaderboard-model-heading", "Model"),

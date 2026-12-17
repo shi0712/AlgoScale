@@ -61,7 +61,9 @@ async function initialize() {
   if (!response.ok) throw new Error("The submission metadata could not be loaded.");
   const detail = await response.json();
   const submission = (detail.submissions || []).find((item) => String(item.submissionId) === submissionId);
-  if (!submission) throw new Error(`Submission #${submissionId} is not published for this problem.`);
+  if (!submission || !isModelVisible(submission)) {
+    throw new Error(`Submission #${submissionId} is not published for this problem.`);
+  }
 
   els.back.href = `./interactive-results.html?id=${problemId}&scope=${submission.mode}`;
   els.problemLabel.textContent = `Interactive problem #${String(problemId).padStart(3, "0")}`;

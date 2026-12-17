@@ -159,7 +159,7 @@ function renderPoint(point) {
       holders.append(element("span", "holder", competitorLabel(holder)));
     });
   } else {
-    holders.append(element("span", "no-record", "No valid record"));
+    holders.append(element("span", "no-record", point.record == null ? "No valid record" : "Record holder hidden"));
   }
 
   summary.append(
@@ -202,7 +202,7 @@ function renderScope() {
   };
   els.scopeNote.textContent = `${scopeDescriptions[activeScope]} Repeated runs use each configuration's best valid result on every point.`;
   els.summaryPoints.textContent = formatNumber(scope.points.length);
-  els.summaryCompetitors.textContent = formatNumber(scope.competitorCount);
+  els.summaryCompetitors.textContent = formatNumber(scope.competitors.length);
   els.summaryRecords.textContent = formatNumber(scope.points.filter((point) => point.record !== null).length);
   els.summaryMetric.textContent = detailData.problem.metric.description;
   renderSubmissions();
@@ -232,6 +232,15 @@ async function loadResults() {
   const problem = problems.find((item) => Number(item.id) === problemId && item.track === "Interactive");
   if (!problem) throw new Error(`Interactive problem #${problemId} does not exist.`);
   detailData = await detailResponse.json();
+  detailData.submissions = detailData.submissions.filter(isModelVisible);
+  for (const scope of Object.values(detailData.scopes)) {
+    scope.competitors = scope.competitors.filter(isModelVisible);
+    for (const point of scope.points) {
+      // Keep the published record and scores even if all record holders are hidden.
+      point.recordHolders = point.recordHolders.filter(isModelVisible);
+      point.results = point.results.filter(isModelVisible);
+    }
+  }
 
   els.problemNumber.textContent = `Interactive problem #${String(problemId).padStart(3, "0")}`;
   els.problemTitle.textContent = problem.title;

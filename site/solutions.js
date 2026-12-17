@@ -338,7 +338,7 @@ async function initialize() {
       ...interactiveManifest.entries
         .filter((entry) => interactiveProblemIds.has(entry.problemId))
         .map((entry) => ({ ...entry, kind: "interactive" })),
-    ].sort((a, b) => a.kind.localeCompare(b.kind)
+    ].filter(isModelVisible).sort((a, b) => a.kind.localeCompare(b.kind)
       || a.problemId - b.problemId
       || a.track.localeCompare(b.track)
       || a.model.localeCompare(b.model));
