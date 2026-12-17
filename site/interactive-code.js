@@ -3,7 +3,7 @@
 const params = new URLSearchParams(window.location.search);
 const submissionId = params.get("submission") || "";
 const problemId = Number(params.get("problem"));
-const release = "20261123-interactive-token-usage";
+const release = "20261217-agent-turns";
 const els = {
   back: document.querySelector("#back-link"),
   problemLabel: document.querySelector("#problem-label"),
@@ -32,7 +32,7 @@ function renderUsage(submission) {
   const metrics = [];
   if (submission.judgeError) metrics.push(["UOJ verdict", submission.judgeError]);
   if (submission.mode === "agent") {
-    if (submission.rounds != null) metrics.push(["Interaction rounds", submission.rounds]);
+    if (submission.rounds != null) metrics.push(["Agent turns", submission.rounds]);
     if (submission.inputTokens != null) metrics.push(["Input tokens", submission.inputTokens]);
     if (submission.cachedInputTokens != null) metrics.push(["Cached input", submission.cachedInputTokens]);
   }

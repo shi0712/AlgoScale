@@ -139,19 +139,74 @@ def usage_from_result(judgement_path: Path, mode: str) -> dict[str, int]:
     return metrics
 
 
+def codex_turns(agent_dir: Path, output_tokens: int | None) -> int | None:
+    """Count distinct usage increments in one complete Codex rollout."""
+    sessions = list((agent_dir / "sessions").rglob("rollout-*.jsonl"))
+    if len(sessions) != 1 or not output_tokens:
+        return None
+    last = turns = 0
+    try:
+        with sessions[0].open("rb") as stream:
+            for line in stream:
+                if b'"token_count"' not in line:
+                    continue
+                payload = json.loads(line).get("payload", {})
+                if payload.get("type") != "token_count":
+                    continue
+                usage = (payload.get("info") or {}).get("total_token_usage") or {}
+                current = _integer_field(usage, "output_tokens")
+                if current is None or current == last:
+                    continue
+                if current < last:
+                    return None
+                turns += 1
+                last = current
+    except (OSError, ValueError, AttributeError):
+        return None
+    return turns if last == output_tokens else None
+
+
+def deepseek_harness_usage(path: Path) -> dict[str, int]:
+    """Use the final harness projection, not a possibly stale live snapshot."""
+    try:
+        data = json.loads(path.read_bytes())["record"]["rows"]["tokenUsage"]["val"]
+        totals = data["totals"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+    if not isinstance(totals, dict):
+        return {}
+    metrics = {}
+    cached = _integer_field(totals, "cacheReadTokens")
+    uncached = _integer_field(totals, "uncachedInputTokens")
+    written = _integer_field(totals, "cacheWriteTokens")
+    output = _integer_field(totals, "outputTokens")
+    if cached is not None:
+        metrics["cachedInputTokens"] = cached
+        if uncached is not None:
+            metrics["inputTokens"] = uncached + cached + (written or 0)
+    if output is not None:
+        metrics["outputTokens"] = output
+    # Step numbers restart on a new user turn. These benchmark runs are single-turn.
+    last = data.get("last")
+    if isinstance(last, dict) and last.get("turn") == 1:
+        if steps := _integer_field(last, "step"):
+            metrics["rounds"] = steps
+    return metrics
+
+
 def usage_from_harbor_trial(judgement_path: Path) -> dict[str, int]:
     """Read agent usage counters from the enclosing Harbor trial."""
     trial_dir = judgement_path.parent.parent
     result_path = trial_dir / "result.json"
-    if not result_path.is_file():
-        return {}
+    agent_dir = trial_dir / "agent"
+    projection = agent_dir / "deepseek-harness-usage.json"
     try:
         result = json.loads(result_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
-        return {}
-    agent = result.get("agent_result")
+        result = {}
+    agent = result.get("agent_result") if isinstance(result, dict) else None
     if not isinstance(agent, dict):
-        return {}
+        agent = {}
     metrics: dict[str, int] = {}
     for key, names in {
         "inputTokens": ("n_input_tokens",),
@@ -162,7 +217,15 @@ def usage_from_harbor_trial(judgement_path: Path) -> dict[str, int]:
         if value is not None:
             metrics[key] = value
 
-    log_path = trial_dir / "agent" / "claude-code.txt"
+    if projection.is_file():
+        metrics.update(deepseek_harness_usage(projection))
+        return metrics
+    if (agent_dir / "codex.txt").is_file():
+        if turns := codex_turns(agent_dir, metrics.get("outputTokens")):
+            metrics["rounds"] = turns
+        return metrics
+
+    log_path = agent_dir / "claude-code.txt"
     message_ids: set[str] = set()
     anonymous_messages = 0
     if log_path.is_file():

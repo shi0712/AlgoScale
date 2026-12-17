@@ -1,6 +1,6 @@
 "use strict";
 
-const SITE_RELEASE = "20261123-interactive-token-usage";
+const SITE_RELEASE = "20261217-agent-turns";
 const params = new URLSearchParams(window.location.search);
 const problemId = Number(params.get("id"));
 const allowedScopes = new Set(["direct", "agent", "combined"]);
@@ -124,7 +124,7 @@ function renderSubmissionCard(submission) {
     );
   }
   if (submission.mode === "agent") {
-    if (submission.rounds != null) meta.append(element("span", "", `${formatNumber(submission.rounds)} rounds`));
+    if (submission.rounds != null) meta.append(element("span", "", `${formatNumber(submission.rounds)} agent turns`));
     if (submission.inputTokens != null) meta.append(element("span", "", `${formatNumber(submission.inputTokens)} input tokens`));
     if (submission.cachedInputTokens != null) meta.append(element("span", "", `${formatNumber(submission.cachedInputTokens)} cached input`));
   }

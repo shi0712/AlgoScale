@@ -1,6 +1,6 @@
 "use strict";
 
-const SITE_RELEASE = "20261125-interactive-ernie";
+const SITE_RELEASE = "20261217-agent-turns";
 const VALID_KINDS = new Set(["standard", "interactive"]);
 
 const state = {
@@ -263,7 +263,7 @@ function renderMetrics(entry) {
       metrics.push(["Scoring points", `${entry.validScoringPoints}/${entry.pointCount}`]);
     }
     if (entry.track === "agent") {
-      if (entry.rounds != null) metrics.push(["Interaction rounds", entry.rounds]);
+      if (entry.rounds != null) metrics.push(["Agent turns", entry.rounds]);
       if (entry.inputTokens != null) metrics.push(["Input tokens", entry.inputTokens]);
       if (entry.cachedInputTokens != null) metrics.push(["Cached input", entry.cachedInputTokens]);
     }
